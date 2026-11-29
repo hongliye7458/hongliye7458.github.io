@@ -10,7 +10,7 @@ During the Fall 2026 semester, I am a visiting student at the [University of Zü
 
 My interests include geometric topology, differential geometry, and geometric analysis. Outside mathematics, I enjoy volleyball and traveling.
 
-[GitHub](https://github.com/hongliye7458) · [More about me](/about/)
+<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#111;&#110;&#103;&#108;&#105;&#46;&#121;&#101;&#64;&#117;&#122;&#104;&#46;&#99;&#104;">Email</a> · [GitHub](https://github.com/hongliye7458) · [More about me](/about/)
 
 ## Lecture notes
 
