@@ -40,11 +40,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid #265a90; outline-offs
 .simple-list li { margin-bottom: 10px; padding-left: 2px; }
 .list-date { display: block; color: #777; font-size: .8rem; }
 .page__content .page-intro { font-size: 1rem; color: #555; }
-.reading-entry { margin-top: 14px; padding-top: 12px; border-top: 1px solid $border-color; }
-.page__content .reading-entry p { margin: 0 0 2px; line-height: 1.5; }
-.page__content .reading-entry h2 { margin: 2px 0 4px; font-size: 1.15rem; line-height: 1.4; }
+.reading-entry { margin-top: 8px; padding-top: 8px; border-top: 1px solid $border-color; }
+.page__content .reading-entry p { margin: 0; line-height: 1.45; }
+.page__content .reading-entry h2 { margin: 0 0 2px; font-size: 1.05rem; line-height: 1.35; }
 .page__content .entry-meta { color: #666; font-size: .8rem; margin-bottom: 0; }
-.reading-entry .text-link { display: inline-block; margin-top: 2px; }
 .page__content .entry-series { font-size: .9rem; color: #555; }
 .file-tag, .availability, .page__content .source-status { color: #666; font-size: .85rem; }
 .file-tag { margin-left: 4px; }
