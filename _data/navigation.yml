@@ -1,9 +1,7 @@
 main:
   - title: "About"
     url: /about/
-  - title: "Course Notes"
-    url: /courses/
-  - title: "Seminar Notes"
-    url: /seminar/
+  - title: "Notes"
+    url: /notes/
   - title: "Blog"
     url: /blog/

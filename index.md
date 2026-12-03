@@ -12,18 +12,23 @@ My interests include geometric topology, differential geometry, and geometric an
 
 <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#111;&#110;&#103;&#108;&#105;&#46;&#121;&#101;&#64;&#117;&#122;&#104;&#46;&#99;&#104;">Email</a> · [GitHub](https://github.com/hongliye7458) · [More about me](/about/)
 
-## Lecture notes
+## Notes
 
-I enjoy writing up my notes in LaTeX. Here are notes from courses I have taken or am currently taking.
+I enjoy writing up mathematics in LaTeX: expository notes, seminar talks, and courses.
 
 <ul class="simple-list">
-<li>Algebraic Topology I <span class="availability">(Ongoing)</span><span class="list-date">Fall 2026 · University of Zürich</span></li>
-<li><a href="{{ '/assets/pdf/Topics_in_High_Dimension_Manifold_Topology.pdf' | relative_url }}">Topics in High-dimensional Manifold Topology</a><span class="list-date">Summer 2026 · Sichuan University</span></li>
-<li><a href="{{ '/assets/pdf/Introduction_to_Riemannian_Geometry.pdf' | relative_url }}">Riemannian Geometry</a><span class="list-date">Spring 2026 · SUSTech</span></li>
-<li><a href="{{ '/assets/pdf/MA215_Probability.pdf' | relative_url }}">Probability</a><span class="list-date">Fall 2024 · SUSTech</span></li>
+{% for note in site.data.expository limit:2 %}
+<li><a href="{{ note.pdf | relative_url }}">{{ note.title }}</a><span class="list-date">Expository · {{ note.date | date: "%b %Y" }}</span></li>
+{% endfor %}
+{% for note in site.data.seminars limit:2 %}
+<li><a href="{{ note.pdf | relative_url }}">{{ note.title }}</a><span class="list-date">Seminar · {{ note.series }}</span></li>
+{% endfor %}
+{% for c in site.data.courses limit:3 %}
+<li>{% if c.pdf %}<a href="{{ c.pdf | relative_url }}">{{ c.title }}</a>{% else %}{{ c.title }} <span class="availability">(Ongoing)</span>{% endif %}<span class="list-date">Course · {{ c.term }} · {{ c.school }}</span></li>
+{% endfor %}
 </ul>
 
-[All course notes](/courses/)
+[All notes](/notes/)
 
 ## Blog
 

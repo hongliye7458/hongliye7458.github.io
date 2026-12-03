@@ -10,7 +10,7 @@ During the Fall 2026 semester, I am a visiting student at the University of Zür
 
 ## Mathematical interests
 
-My interests include **geometric topology**, **differential geometry**, and **geometric analysis**. This website collects my [course notes](/courses/) and [seminar notes](/seminar/).
+My interests include **geometric topology**, **differential geometry**, and **geometric analysis**. This website collects my [notes](/notes/): expository writing, seminar notes, and course notes.
 
 ## Beyond mathematics
 

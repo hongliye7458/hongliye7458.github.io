@@ -1,0 +1,28 @@
+# Course notes, newest first. Omit `pdf` for notes still in progress.
+- title: Algebraic Topology I
+  term: Fall 2026
+  school: University of Zürich
+  status: Ongoing — notes in progress.
+- title: Topics in High-dimensional Manifold Topology
+  term: Summer 2026
+  school: Sichuan University
+  instructor: Prof. Su Yang
+  pdf: /assets/pdf/Topics_in_High_Dimension_Manifold_Topology.pdf
+  updated: 2026-10-16
+  pages: 50
+- title: Riemannian Geometry
+  term: Spring 2026
+  school: SUSTech
+  code: MAT7108
+  instructor: Prof. Ma Man Shun
+  pdf: /assets/pdf/Introduction_to_Riemannian_Geometry.pdf
+  updated: 2026-10-14
+  pages: 120
+- title: Probability
+  term: Fall 2024
+  school: SUSTech
+  code: MA215
+  instructor: Prof. Hong Jieliang
+  pdf: /assets/pdf/MA215_Probability.pdf
+  updated: 2026-10-17
+  pages: 49
